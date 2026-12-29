@@ -180,8 +180,7 @@ flowchart TB
 
 ## 八、演示
 
-📺 **在线观看（3 分钟）**：[GitHub Release · demo-v1](../../releases/tag/demo-v1)
-<!-- 待填：Release 建好后，可把上面的链接换成视频附件直链，或换成 B 站 / YouTube 外链；改这一行即可 -->
+📺 **在线观看（3 分钟）**：[palletpilot-demo-3min.mp4](https://github.com/ofo-hu/palletpilot-showcase/releases/download/demo-v1/palletpilot-demo-3min.mp4) · [Release 说明](https://github.com/ofo-hu/palletpilot-showcase/releases/tag/demo-v1)
 
 3 分钟演示视频的分镜、口播要点与录制约定见 [`docs/demo.md`](docs/demo.md)（录制环境：本机 + 三实例 PLC 模拟器，非客户现场）。
 

@@ -1,7 +1,6 @@
 # 演示：3 分钟看完这套系统在干什么
 
-📺 **在线观看（3 分钟）**：[GitHub Release · demo-v1](../../releases/tag/demo-v1)
-<!-- 待填：Release 建好后把链接换成附件直链（或 B 站 / YouTube 外链），只改这一行 -->
+📺 **在线观看（3 分钟）**：[palletpilot-demo-3min.mp4](https://github.com/ofo-hu/palletpilot-showcase/releases/download/demo-v1/palletpilot-demo-3min.mp4) · [Release 说明](https://github.com/ofo-hu/palletpilot-showcase/releases/tag/demo-v1)
 
 > 录制环境：单台开发机 + **三个实例的 PLC 模拟器**（高温线 / 二注线 / 化成线），非客户现场、无真实产线数据。
 > 成片：3 分 00 秒，1920×1080 / 30 fps，无字幕、静音（现场同步口播）。
